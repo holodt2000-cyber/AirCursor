@@ -1,0 +1,7 @@
+mediapipe>=0.10.30
+opencv-python>=4.9
+numpy>=1.26
+pyautogui>=0.9.54
+
+# нужен только для --backend yolo
+ultralytics>=8.2
